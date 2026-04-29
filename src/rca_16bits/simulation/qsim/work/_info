@@ -1,0 +1,168 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11e vcom 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/UCPEL/Downloads/Matriz/rca_16bits/simulation/qsim
+T_opt
+!i145 1
+!i144 0
+!s110 1777294460
+VkP0jae8E0F4b;h:eZYEAb2
+04 22 15 work rca_16bits_vhd_vec_tst rca_16bits_arch 1
+=1-70b5e8fc9b7c-69ef5c7b-13b-3540
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U3 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L cycloneive -L altera -L altera_mf -L 220model -L sgate -L altera_lnsim +acc
+tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+OL;O;2025.2;82
+Ehard_block
+Z2 w1777294456
+Z3 DPx4 ieee 16 vital_primitives 0 22 G>kiXP8Q9dRClKfK1Zn7j1
+Z4 DPx10 cycloneive 20 cycloneive_atom_pack 0 22 Fl:z4XT4QeMENabFAZLcN1
+Z5 DPx4 ieee 12 vital_timing 0 22 J>EBealN09f8GzldA[z2>3
+Z6 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z7 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+Z8 DPx10 cycloneive 21 cycloneive_components 0 22 G7f=dFn9TOAba<6b7AgXm2
+!i122 0
+R1
+Z9 8rca_16bits.vho
+Z10 Frca_16bits.vho
+l0
+L35 1
+VMK=A;40ce7^o]bAk<=Mc12
+!s100 >mXi5[`cD`bFC`UBKA<om3
+Z11 OL;C;2025.2;82
+32
+Z12 !s110 1777294458
+!i10b 1
+Z13 !s108 1777294458.000000
+Z14 !s90 -work|work|rca_16bits.vho|
+Z15 !s107 rca_16bits.vho|
+!i113 0
+Z16 o-work work
+Z17 tExplicit 1 CvgOpt 0 defaultOptions 1083072464
+Astructure
+R3
+R4
+R5
+R6
+R7
+R8
+DEx4 work 10 hard_block 0 22 MK=A;40ce7^o]bAk<=Mc12
+!i122 0
+l65
+L51 20
+VK@^2ESJkSeHg`X4Zi5Q<11
+!s100 [5;Wd8QGQ>@2NGoJ1I]Y43
+R11
+32
+R12
+!i10b 1
+R13
+R14
+R15
+!i113 0
+R16
+R17
+Erca_16bits
+R2
+R3
+R4
+R5
+R6
+R7
+R8
+!i122 0
+R1
+R9
+R10
+l0
+L78 1
+VhhhL1B94Tj16Mho]X@n071
+!s100 25UJO1Gg1=l^CeFLPmaBb2
+R11
+32
+R12
+!i10b 1
+R13
+R14
+R15
+!i113 0
+R16
+R17
+Astructure
+R3
+R4
+R5
+R6
+R7
+R8
+DEx4 work 10 rca_16bits 0 22 hhhL1B94Tj16Mho]X@n071
+!i122 0
+l244
+L140 1232
+VXDZ7lUkQV[lkA[XX:J[I13
+!s100 d5jg7<SmkiN5hLPH3:KRk1
+R11
+32
+R12
+!i10b 1
+R13
+R14
+R15
+!i113 0
+R16
+R17
+Erca_16bits_vhd_vec_tst
+Z18 w1777294455
+R6
+R7
+!i122 1
+R1
+Z19 8Waveform.vwf.vht
+Z20 FWaveform.vwf.vht
+l0
+L32 1
+VP4J`o]zB]bR<^7T^jKa9>0
+!s100 _Q8ZB2LQRB=:]M<m6aZ]Y3
+R11
+32
+R12
+!i10b 1
+R13
+Z21 !s90 -work|work|Waveform.vwf.vht|
+Z22 !s107 Waveform.vwf.vht|
+!i113 0
+R16
+R17
+Arca_16bits_arch
+R6
+R7
+DEx4 work 22 rca_16bits_vhd_vec_tst 0 22 P4J`o]zB]bR<^7T^jKa9>0
+!i122 1
+l49
+L34 260
+VYlJoZg_^V8joKhcTh=DW]1
+!s100 K6=@;7>bG4V9N[EkM`3Qj2
+R11
+32
+R12
+!i10b 1
+R13
+R21
+R22
+!i113 0
+R16
+R17

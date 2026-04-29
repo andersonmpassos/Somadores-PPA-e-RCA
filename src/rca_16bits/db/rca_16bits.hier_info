@@ -1,0 +1,229 @@
+|rca_16bits
+A[0] => full_adder:FA0.A
+A[1] => full_adder:FA1.A
+A[2] => full_adder:FA2.A
+A[3] => full_adder:FA3.A
+A[4] => full_adder:FA4.A
+A[5] => full_adder:FA5.A
+A[6] => full_adder:FA6.A
+A[7] => full_adder:FA7.A
+A[8] => full_adder:FA8.A
+A[9] => full_adder:FA9.A
+A[10] => full_adder:FA10.A
+A[11] => full_adder:FA11.A
+A[12] => full_adder:FA12.A
+A[13] => full_adder:FA13.A
+A[14] => full_adder:FA14.A
+A[15] => full_adder:FA15.A
+B[0] => full_adder:FA0.B
+B[1] => full_adder:FA1.B
+B[2] => full_adder:FA2.B
+B[3] => full_adder:FA3.B
+B[4] => full_adder:FA4.B
+B[5] => full_adder:FA5.B
+B[6] => full_adder:FA6.B
+B[7] => full_adder:FA7.B
+B[8] => full_adder:FA8.B
+B[9] => full_adder:FA9.B
+B[10] => full_adder:FA10.B
+B[11] => full_adder:FA11.B
+B[12] => full_adder:FA12.B
+B[13] => full_adder:FA13.B
+B[14] => full_adder:FA14.B
+B[15] => full_adder:FA15.B
+Cin => full_adder:FA0.Cin
+S[0] <= full_adder:FA0.S
+S[1] <= full_adder:FA1.S
+S[2] <= full_adder:FA2.S
+S[3] <= full_adder:FA3.S
+S[4] <= full_adder:FA4.S
+S[5] <= full_adder:FA5.S
+S[6] <= full_adder:FA6.S
+S[7] <= full_adder:FA7.S
+S[8] <= full_adder:FA8.S
+S[9] <= full_adder:FA9.S
+S[10] <= full_adder:FA10.S
+S[11] <= full_adder:FA11.S
+S[12] <= full_adder:FA12.S
+S[13] <= full_adder:FA13.S
+S[14] <= full_adder:FA14.S
+S[15] <= full_adder:FA15.S
+S[16] <= full_adder:FA15.Cout
+
+
+|rca_16bits|full_adder:FA0
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA1
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA2
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA3
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA4
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA5
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA6
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA7
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA8
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA9
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA10
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA11
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA12
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA13
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA14
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|rca_16bits|full_adder:FA15
+A => AxorB.IN0
+A => Cout.IN0
+B => AxorB.IN1
+B => Cout.IN1
+Cin => S.IN1
+Cin => Cout.IN1
+S <= S.DB_MAX_OUTPUT_PORT_TYPE
+Cout <= Cout.DB_MAX_OUTPUT_PORT_TYPE
+
+

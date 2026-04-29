@@ -1,0 +1,228 @@
+Determining the location of the ModelSim executable...
+
+Using: C:/altera/25.1std/questa_fse/win64
+
+To specify a ModelSim executable directory, select: Tools -> Options -> EDA Tool Options
+Note: if both Questa Intel FPGA Edition and ModelSim executables are available, Questa Intel FPGA Edition will be used.
+
+**** Generating the ModelSim Testbench ****
+
+quartus_eda --gen_testbench --tool=modelsim_oem --format=vhdl --write_settings_files=off ppa_8bits -c ppa_8bits --vector_source="C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/Waveform.vwf" --testbench_file="C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/simulation/qsim/Waveform.vwf.vht"
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+
+Info: *******************************************************************
+Info: Running Quartus Prime EDA Netlist Writer
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Mon Apr 27 10:08:56 2026
+Info: Command: quartus_eda --gen_testbench --tool=modelsim_oem --format=vhdl --write_settings_files=off ppa_8bits -c ppa_8bits --vector_source=C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/Waveform.vwf --testbench_file=C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/simulation/qsim/Waveform.vwf.vht
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+
+Completed successfully. 
+
+**** Generating the functional simulation netlist ****
+
+quartus_eda --write_settings_files=off --simulation --functional=on --flatten_buses=off --tool=modelsim_oem --format=vhdl --output_directory="C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/simulation/qsim/" ppa_8bits -c ppa_8bits
+
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+
+Info: *******************************************************************
+Info: Running Quartus Prime EDA Netlist Writer
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Mon Apr 27 10:08:57 2026
+Info: Command: quartus_eda --write_settings_files=off --simulation=on --functional=on --flatten_buses=off --tool=modelsim_oem --format=vhdl --output_directory=C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/simulation/qsim/ ppa_8bits -c ppa_8bits
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (204019): Generated file ppa_8bits.vho in folder "C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/simulation/qsim//" for EDA simulation tool
+Info: Quartus Prime EDA Netlist Writer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 4666 megabytes
+    Info: Processing ended: Mon Apr 27 10:08:58 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+Completed successfully. 
+
+**** Generating the ModelSim .do script ****
+
+C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/simulation/qsim/ppa_8bits.do generated.
+
+Completed successfully. 
+
+**** Running the ModelSim simulation ****
+
+C:/altera/25.1std/questa_fse/win64/vsim -c -do ppa_8bits.do
+
+Reading pref.tcl
+
+
+# 2025.2
+
+
+# do ppa_8bits.do
+
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+
+# Questa Altera Starter FPGA Edition-64 vcom 2025.2 Compiler 2025.05 May 31 2025
+
+# Start time: 10:08:59 on Apr 27,2026
+# vcom -work work ppa_8bits.vho 
+# ** Note: (vcom-220) 'C:/altera/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+
+# -- Loading package STANDARD
+
+# -- Loading package TEXTIO
+
+# -- Loading package std_logic_1164
+
+# -- Loading package VITAL_Timing
+
+# -- Loading package VITAL_Primitives
+
+# -- Loading package cycloneive_atom_pack
+
+# -- Loading package cycloneive_components
+
+# -- Compiling entity hard_block
+
+# -- Compiling architecture structure of hard_block
+
+# -- Compiling entity ppa_8bits
+# -- Compiling architecture structure of ppa_8bits
+
+# End time: 10:08:59 on Apr 27,2026, Elapsed time: 0:00:00
+
+# Errors: 0, Warnings: 0
+
+# Questa Altera Starter FPGA Edition-64 vcom 2025.2 Compiler 2025.05 May 31 2025
+
+# Start time: 10:08:59 on Apr 27,2026
+# vcom -work work Waveform.vwf.vht 
+# ** Note: (vcom-220) 'C:/altera/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+
+# -- Loading package STANDARD
+
+# -- Loading package TEXTIO
+
+# -- Loading package std_logic_1164
+
+# -- Compiling entity ppa_8bits_vhd_vec_tst
+
+# -- Compiling architecture ppa_8bits_arch of ppa_8bits_vhd_vec_tst
+
+# End time: 10:09:00 on Apr 27,2026, Elapsed time: 0:00:01
+
+# Errors: 0, Warnings: 0
+
+# ** Note: (vsim-220) 'C:/altera/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -voptargs=""+acc"" -c -t 1ps -L cycloneive -L altera -L altera_mf -L 220model -L sgate -L altera_lnsim work.ppa_8bits_vhd_vec_tst 
+# Start time: 10:09:00 on Apr 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'C:/altera/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.ppa_8bits_vhd_vec_tst(ppa_8bits_arch)#1
+# Loading ieee.vital_timing(body)
+# Loading ieee.vital_primitives(body)
+# Loading cycloneive.cycloneive_atom_pack(body)
+# Loading cycloneive.cycloneive_components
+# Loading work.ppa_8bits(structure)#1
+# Loading work.hard_block(structure)#1
+# Loading ieee.std_logic_arith(body)
+# Loading cycloneive.cycloneive_io_obuf(arch)#1
+# Loading cycloneive.cycloneive_io_ibuf(arch)#1
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#1
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#2
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#3
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#4
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#5
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#6
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#7
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#8
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#9
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#10
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#11
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#12
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#13
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#14
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#15
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#16
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#17
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#18
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#19
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#20
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#21
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#22
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#23
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#24
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#25
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#26
+# Loading cycloneive.cycloneive_lcell_comb(vital_lcell_comb)#27
+
+# after#36
+
+# End time: 10:09:05 on Apr 27,2026, Elapsed time: 0:00:05
+# Errors: 0, Warnings: 1
+
+Completed successfully. 
+
+**** Converting ModelSim VCD to vector waveform ****
+
+Reading C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/Waveform.vwf...
+
+Reading C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/simulation/qsim/ppa_8bits.msim.vcd...
+
+Processing channel transitions... 
+
+Writing the resulting VWF to C:/Users/UCPEL/Downloads/Matriz/ppc_8bits/simulation/qsim/ppa_8bits_20260427100905.sim.vwf
+
+Finished VCD to VWF conversion.
+
+Completed successfully. 
+
+All completed.

@@ -1,0 +1,591 @@
+$comment
+	File created using the following command:
+		vcd file rca_16bits.msim.vcd -direction
+$end
+$date
+	Mon Apr 27 09:54:21 2026
+$end
+$version
+	Questa Altera Starter FPGA Edition Version 2025.2
+$end
+$timescale
+	1ps
+$end
+
+$scope module rca_16bits_vhd_vec_tst $end
+$var wire 1 ! A [15] $end
+$var wire 1 " A [14] $end
+$var wire 1 # A [13] $end
+$var wire 1 $ A [12] $end
+$var wire 1 % A [11] $end
+$var wire 1 & A [10] $end
+$var wire 1 ' A [9] $end
+$var wire 1 ( A [8] $end
+$var wire 1 ) A [7] $end
+$var wire 1 * A [6] $end
+$var wire 1 + A [5] $end
+$var wire 1 , A [4] $end
+$var wire 1 - A [3] $end
+$var wire 1 . A [2] $end
+$var wire 1 / A [1] $end
+$var wire 1 0 A [0] $end
+$var wire 1 1 B [15] $end
+$var wire 1 2 B [14] $end
+$var wire 1 3 B [13] $end
+$var wire 1 4 B [12] $end
+$var wire 1 5 B [11] $end
+$var wire 1 6 B [10] $end
+$var wire 1 7 B [9] $end
+$var wire 1 8 B [8] $end
+$var wire 1 9 B [7] $end
+$var wire 1 : B [6] $end
+$var wire 1 ; B [5] $end
+$var wire 1 < B [4] $end
+$var wire 1 = B [3] $end
+$var wire 1 > B [2] $end
+$var wire 1 ? B [1] $end
+$var wire 1 @ B [0] $end
+$var wire 1 A Cin $end
+$var wire 1 B S [16] $end
+$var wire 1 C S [15] $end
+$var wire 1 D S [14] $end
+$var wire 1 E S [13] $end
+$var wire 1 F S [12] $end
+$var wire 1 G S [11] $end
+$var wire 1 H S [10] $end
+$var wire 1 I S [9] $end
+$var wire 1 J S [8] $end
+$var wire 1 K S [7] $end
+$var wire 1 L S [6] $end
+$var wire 1 M S [5] $end
+$var wire 1 N S [4] $end
+$var wire 1 O S [3] $end
+$var wire 1 P S [2] $end
+$var wire 1 Q S [1] $end
+$var wire 1 R S [0] $end
+
+$scope module i1 $end
+$var wire 1 S gnd $end
+$var wire 1 T vcc $end
+$var wire 1 U unknown $end
+$var wire 1 V devoe $end
+$var wire 1 W devclrn $end
+$var wire 1 X devpor $end
+$var wire 1 Y ww_devoe $end
+$var wire 1 Z ww_devclrn $end
+$var wire 1 [ ww_devpor $end
+$var wire 1 \ ww_A [15] $end
+$var wire 1 ] ww_A [14] $end
+$var wire 1 ^ ww_A [13] $end
+$var wire 1 _ ww_A [12] $end
+$var wire 1 ` ww_A [11] $end
+$var wire 1 a ww_A [10] $end
+$var wire 1 b ww_A [9] $end
+$var wire 1 c ww_A [8] $end
+$var wire 1 d ww_A [7] $end
+$var wire 1 e ww_A [6] $end
+$var wire 1 f ww_A [5] $end
+$var wire 1 g ww_A [4] $end
+$var wire 1 h ww_A [3] $end
+$var wire 1 i ww_A [2] $end
+$var wire 1 j ww_A [1] $end
+$var wire 1 k ww_A [0] $end
+$var wire 1 l ww_B [15] $end
+$var wire 1 m ww_B [14] $end
+$var wire 1 n ww_B [13] $end
+$var wire 1 o ww_B [12] $end
+$var wire 1 p ww_B [11] $end
+$var wire 1 q ww_B [10] $end
+$var wire 1 r ww_B [9] $end
+$var wire 1 s ww_B [8] $end
+$var wire 1 t ww_B [7] $end
+$var wire 1 u ww_B [6] $end
+$var wire 1 v ww_B [5] $end
+$var wire 1 w ww_B [4] $end
+$var wire 1 x ww_B [3] $end
+$var wire 1 y ww_B [2] $end
+$var wire 1 z ww_B [1] $end
+$var wire 1 { ww_B [0] $end
+$var wire 1 | ww_Cin $end
+$var wire 1 } ww_S [16] $end
+$var wire 1 ~ ww_S [15] $end
+$var wire 1 !! ww_S [14] $end
+$var wire 1 "! ww_S [13] $end
+$var wire 1 #! ww_S [12] $end
+$var wire 1 $! ww_S [11] $end
+$var wire 1 %! ww_S [10] $end
+$var wire 1 &! ww_S [9] $end
+$var wire 1 '! ww_S [8] $end
+$var wire 1 (! ww_S [7] $end
+$var wire 1 )! ww_S [6] $end
+$var wire 1 *! ww_S [5] $end
+$var wire 1 +! ww_S [4] $end
+$var wire 1 ,! ww_S [3] $end
+$var wire 1 -! ww_S [2] $end
+$var wire 1 .! ww_S [1] $end
+$var wire 1 /! ww_S [0] $end
+$var wire 1 0! \S[0]~output_o\ $end
+$var wire 1 1! \S[1]~output_o\ $end
+$var wire 1 2! \S[2]~output_o\ $end
+$var wire 1 3! \S[3]~output_o\ $end
+$var wire 1 4! \S[4]~output_o\ $end
+$var wire 1 5! \S[5]~output_o\ $end
+$var wire 1 6! \S[6]~output_o\ $end
+$var wire 1 7! \S[7]~output_o\ $end
+$var wire 1 8! \S[8]~output_o\ $end
+$var wire 1 9! \S[9]~output_o\ $end
+$var wire 1 :! \S[10]~output_o\ $end
+$var wire 1 ;! \S[11]~output_o\ $end
+$var wire 1 <! \S[12]~output_o\ $end
+$var wire 1 =! \S[13]~output_o\ $end
+$var wire 1 >! \S[14]~output_o\ $end
+$var wire 1 ?! \S[15]~output_o\ $end
+$var wire 1 @! \S[16]~output_o\ $end
+$var wire 1 A! \Cin~input_o\ $end
+$var wire 1 B! \A[0]~input_o\ $end
+$var wire 1 C! \B[0]~input_o\ $end
+$var wire 1 D! \FA0|S~0_combout\ $end
+$var wire 1 E! \B[1]~input_o\ $end
+$var wire 1 F! \A[1]~input_o\ $end
+$var wire 1 G! \FA0|Cout~0_combout\ $end
+$var wire 1 H! \FA1|S~combout\ $end
+$var wire 1 I! \A[2]~input_o\ $end
+$var wire 1 J! \B[2]~input_o\ $end
+$var wire 1 K! \FA1|Cout~0_combout\ $end
+$var wire 1 L! \FA2|S~combout\ $end
+$var wire 1 M! \FA2|Cout~0_combout\ $end
+$var wire 1 N! \A[3]~input_o\ $end
+$var wire 1 O! \B[3]~input_o\ $end
+$var wire 1 P! \FA3|S~combout\ $end
+$var wire 1 Q! \FA3|Cout~0_combout\ $end
+$var wire 1 R! \B[4]~input_o\ $end
+$var wire 1 S! \A[4]~input_o\ $end
+$var wire 1 T! \FA4|S~combout\ $end
+$var wire 1 U! \B[5]~input_o\ $end
+$var wire 1 V! \A[5]~input_o\ $end
+$var wire 1 W! \FA4|Cout~0_combout\ $end
+$var wire 1 X! \FA5|S~combout\ $end
+$var wire 1 Y! \A[6]~input_o\ $end
+$var wire 1 Z! \FA5|Cout~0_combout\ $end
+$var wire 1 [! \B[6]~input_o\ $end
+$var wire 1 \! \FA6|S~combout\ $end
+$var wire 1 ]! \A[7]~input_o\ $end
+$var wire 1 ^! \B[7]~input_o\ $end
+$var wire 1 _! \FA6|Cout~0_combout\ $end
+$var wire 1 `! \FA7|S~combout\ $end
+$var wire 1 a! \B[8]~input_o\ $end
+$var wire 1 b! \FA7|Cout~0_combout\ $end
+$var wire 1 c! \A[8]~input_o\ $end
+$var wire 1 d! \FA8|S~combout\ $end
+$var wire 1 e! \FA8|Cout~0_combout\ $end
+$var wire 1 f! \A[9]~input_o\ $end
+$var wire 1 g! \B[9]~input_o\ $end
+$var wire 1 h! \FA9|S~combout\ $end
+$var wire 1 i! \FA9|Cout~0_combout\ $end
+$var wire 1 j! \A[10]~input_o\ $end
+$var wire 1 k! \B[10]~input_o\ $end
+$var wire 1 l! \FA10|S~combout\ $end
+$var wire 1 m! \B[11]~input_o\ $end
+$var wire 1 n! \FA10|Cout~0_combout\ $end
+$var wire 1 o! \A[11]~input_o\ $end
+$var wire 1 p! \FA11|S~combout\ $end
+$var wire 1 q! \FA11|Cout~0_combout\ $end
+$var wire 1 r! \B[12]~input_o\ $end
+$var wire 1 s! \A[12]~input_o\ $end
+$var wire 1 t! \FA12|S~combout\ $end
+$var wire 1 u! \FA12|Cout~0_combout\ $end
+$var wire 1 v! \B[13]~input_o\ $end
+$var wire 1 w! \A[13]~input_o\ $end
+$var wire 1 x! \FA13|S~combout\ $end
+$var wire 1 y! \B[14]~input_o\ $end
+$var wire 1 z! \A[14]~input_o\ $end
+$var wire 1 {! \FA13|Cout~0_combout\ $end
+$var wire 1 |! \FA14|S~combout\ $end
+$var wire 1 }! \B[15]~input_o\ $end
+$var wire 1 ~! \FA14|Cout~0_combout\ $end
+$var wire 1 !" \A[15]~input_o\ $end
+$var wire 1 "" \FA15|S~combout\ $end
+$var wire 1 #" \FA15|Cout~0_combout\ $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0A
+0S
+1T
+xU
+1V
+1W
+1X
+1Y
+1Z
+1[
+0|
+00!
+01!
+02!
+03!
+04!
+05!
+06!
+07!
+08!
+09!
+0:!
+0;!
+0<!
+0=!
+0>!
+0?!
+0@!
+0A!
+0B!
+0C!
+0D!
+0E!
+0F!
+0G!
+0H!
+0I!
+0J!
+0K!
+0L!
+0M!
+0N!
+0O!
+0P!
+0Q!
+0R!
+0S!
+0T!
+0U!
+0V!
+0W!
+0X!
+0Y!
+0Z!
+0[!
+0\!
+0]!
+0^!
+0_!
+0`!
+0a!
+0b!
+0c!
+0d!
+0e!
+0f!
+0g!
+0h!
+0i!
+0j!
+0k!
+0l!
+0m!
+0n!
+0o!
+0p!
+0q!
+0r!
+0s!
+0t!
+0u!
+0v!
+0w!
+0x!
+0y!
+0z!
+0{!
+0|!
+0}!
+0~!
+0!"
+0""
+0#"
+0!
+0"
+0#
+0$
+0%
+0&
+0'
+0(
+0)
+0*
+0+
+0,
+0-
+0.
+0/
+00
+01
+02
+03
+04
+05
+06
+07
+08
+09
+0:
+0;
+0<
+0=
+0>
+0?
+0@
+0\
+0]
+0^
+0_
+0`
+0a
+0b
+0c
+0d
+0e
+0f
+0g
+0h
+0i
+0j
+0k
+0l
+0m
+0n
+0o
+0p
+0q
+0r
+0s
+0t
+0u
+0v
+0w
+0x
+0y
+0z
+0{
+0B
+0C
+0D
+0E
+0F
+0G
+0H
+0I
+0J
+0K
+0L
+0M
+0N
+0O
+0P
+0Q
+0R
+0}
+0~
+0!!
+0"!
+0#!
+0$!
+0%!
+0&!
+0'!
+0(!
+0)!
+0*!
+0+!
+0,!
+0-!
+0.!
+0/!
+$end
+#100000
+10
+1@
+1k
+1{
+1C!
+1B!
+1G!
+1H!
+11!
+1.!
+1Q
+#200000
+00
+0@
+1/
+1?
+0k
+1j
+0{
+1z
+1E!
+0C!
+1F!
+0B!
+0G!
+1K!
+1L!
+0H!
+01!
+12!
+0.!
+1-!
+0Q
+1P
+#300000
+10
+1@
+1k
+1{
+1C!
+1B!
+1G!
+1H!
+11!
+1.!
+1Q
+#400000
+00
+0@
+0/
+0?
+1.
+1>
+0k
+0j
+1i
+0{
+0z
+1y
+1J!
+0E!
+0C!
+1I!
+0F!
+0B!
+0G!
+0K!
+1M!
+1P!
+0L!
+0H!
+01!
+02!
+13!
+0.!
+0-!
+1,!
+0Q
+0P
+1O
+#500000
+10
+1@
+1k
+1{
+1C!
+1B!
+1G!
+1H!
+11!
+1.!
+1Q
+#600000
+00
+0@
+1/
+1?
+0k
+1j
+0{
+1z
+1E!
+0C!
+1F!
+0B!
+0G!
+1K!
+1L!
+0H!
+01!
+12!
+0.!
+1-!
+0Q
+1P
+#700000
+10
+1@
+1k
+1{
+1C!
+1B!
+1G!
+1H!
+11!
+1.!
+1Q
+#800000
+00
+0@
+0/
+0?
+0.
+0>
+1-
+1=
+0k
+0j
+0i
+1h
+0{
+0z
+0y
+1x
+1O!
+0J!
+0E!
+0C!
+1N!
+0I!
+0F!
+0B!
+0G!
+0K!
+0M!
+1Q!
+1T!
+0P!
+0L!
+0H!
+01!
+02!
+03!
+14!
+0.!
+0-!
+0,!
+1+!
+0Q
+0P
+0O
+1N
+#900000
+10
+1@
+1k
+1{
+1C!
+1B!
+1G!
+1H!
+11!
+1.!
+1Q
+#1000000
